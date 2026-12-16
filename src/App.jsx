@@ -100,56 +100,56 @@ export default function App() {
       icon: FileText,
       title: "Resume",
       description: "My web-based resume and experience",
-      url: "https://resume.krish2005.tech"
+      url: "https://resume.krish.codes"
     },
     {
       id: 5,
       icon: BookOpen,
       title: "Blog",
       description: "My personal digital journal and thoughts",
-      url: "https://blog.krish2005.tech"
+      url: "https://blog.krish.codes"
     },
     {
       id: 6,
       icon: MessageCircle,
       title: "Chat Room",
       description: "A simple real-time chatroom application",
-      url: "https://chat.krish2005.tech"
+      url: "https://chat.krish.codes"
     },
     {
       id: 9,
       icon: File,
       title: "PDF Tools",
       description: "Secure, client-side PDF tools with no uploads",
-      url: "https://pdf.krish2005.tech"
+      url: "https://pdf.krish.codes"
     },
     {
       id: 7,
       icon: Calendar,
       title: "Timetable Generator",
       description: "Generate timetables from a course list",
-      url: "https://timetable.krish2005.tech"
+      url: "https://timetable.krish.codes"
     },
     {
       id: 11,
       icon: KeyRound,
       title: "JWT Decoder/Encoder",
       description: "Decode and encode JSON Web Tokens easily",
-      url: "https://jwt.krish2005.tech"
+      url: "https://jwt.krish.codes"
     },
     {
   id: 12,
   icon: FileBraces,
   title: "API Tester",
   description: "Simple HTTP APIs request tool",
-  url: "https://apitester.krish2005.tech"
+  url: "https://apitester.krish.codes"
 },
 {
   id: 13,
   icon: BotMessageSquare,
   title: "RAG Q&A",
   description: "Ask questions directly related to academic regulations",
-  url: "https://rag.krish2005.tech"
+  url: "https://rag.krish.codes"
 },
 
     {
@@ -157,7 +157,7 @@ export default function App() {
       icon: Brain,
       title: "Neural Car Simulation",
       description: "A JavaScript neural network that drives a car",
-      url: "https://car.krish2005.tech"
+      url: "https://car.krish.codes"
     },
     {
       id: 10,
