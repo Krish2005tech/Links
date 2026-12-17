@@ -1,5 +1,5 @@
 import { useState } from "react";
-import { Github, Linkedin, Mail, FileText, Moon, Sun,FileBraces,BotMessageSquare, Globe,KeyRound, BookOpen, MessageCircle, Calendar, Brain, File, Flame } from "lucide-react";
+import { Github, Linkedin, Mail, FileText, Moon, Sun,FileBraces,BotMessageSquare, Globe,KeyRound, BookOpen, MessageCircle, Calendar, Brain, File, Flame, Camera, Network } from "lucide-react";
 
 function LinkCard({ icon: Icon, iconType = "lucide", title, description, url, isDark }) {
   return (
@@ -136,6 +136,20 @@ export default function App() {
       title: "JWT Decoder/Encoder",
       description: "Decode and encode JSON Web Tokens easily",
       url: "https://jwt.krish.codes"
+    },
+    {
+      id: 14,
+      icon: Camera,
+      title: "Photobooth",
+      description: "Snap fun photo strips right in your browser",
+      url: "https://photobooth.krish.codes"
+    },
+    {
+      id: 15,
+      icon: Network,
+      title: "DNS Lookup",
+      description: "Query DNS records for any domain",
+      url: "https://dns.krish.codes"
     },
     {
   id: 12,
