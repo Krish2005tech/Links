@@ -1,5 +1,5 @@
 import { useState } from "react";
-import { Github, Linkedin, Mail, FileText, Moon, Sun,FileBraces,BotMessageSquare, Globe,KeyRound, BookOpen, MessageCircle, Calendar, Brain, File, Flame, Camera, Network } from "lucide-react";
+import { Github, Linkedin, Mail, FileText, Moon, Sun,FileBraces,BotMessageSquare, Globe,KeyRound, BookOpen, MessageCircle, Calendar, Brain, File, Flame, Camera, Network, PenTool, TrendingUp, Code, Shapes, Orbit } from "lucide-react";
 
 function LinkCard({ icon: Icon, iconType = "lucide", title, description, url, isDark }) {
   return (
@@ -143,6 +143,41 @@ export default function App() {
       title: "Photobooth",
       description: "Snap fun photo strips right in your browser",
       url: "https://photobooth.krish.codes"
+    },
+    {
+      id: 16,
+      icon: PenTool,
+      title: "Skribix",
+      description: "Draw and let AI guess your sketches in real-time",
+      url: "https://sketch.krish.codes"
+    },
+    {
+      id: 17,
+      icon: TrendingUp,
+      title: "Quant",
+      description: "Quantitative finance beginner notes and resources",
+      url: "https://quant.krish.codes"
+    },
+    {
+      id: 18,
+      icon: Code,
+      title: "DSA",
+      description: "Data structures and algorithms quick revision cheat sheet",
+      url: "https://dsa.krish.codes"
+    },
+    {
+      id: 19,
+      icon: Shapes,
+      title: "Icons",
+      description: "Browse and grab icons quickly",
+      url: "https://icons.krish.codes"
+    },
+    {
+      id: 20,
+      icon: Orbit,
+      title: "Planet",
+      description: "Explore an interactive planet",
+      url: "https://planet.krish.codes"
     },
     {
       id: 15,
